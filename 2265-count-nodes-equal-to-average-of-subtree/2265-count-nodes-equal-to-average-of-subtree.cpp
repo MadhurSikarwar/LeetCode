@@ -12,14 +12,16 @@
  */
 class Solution {
 public:
+    //whenever we gotta process the subtree before the main node postOrder is the way to go 
     pair<int,int> postOrder(TreeNode* root,int& ans) {
+        // pair {sum, nodeCount}
         if (root == nullptr) return {0,0};
-        auto left = postOrder(root->left,ans);
-        auto right = postOrder(root->right,ans);
-        int sum = root->val + left.first + right.first;
-        int nodeCount = 1 + left.second + right.second;
+        auto left = postOrder(root->left,ans); //processing left
+        auto right = postOrder(root->right,ans); //processing right
+        int sum = root->val + left.first + right.first; //total sum
+        int nodeCount = 1 + left.second + right.second; //total nodeCount
         if(root->val == sum/nodeCount) ans++;
-        return {sum,nodeCount};
+        return {sum,nodeCount}; //each node has its sum and its nodeCount for its subtree returned as a pair
     }
     int averageOfSubtree(TreeNode* root) {
         if (root == nullptr)
