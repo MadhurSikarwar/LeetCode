@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0078-subsets) |
 ## Backtracking
 |  |
@@ -35,4 +36,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/MadhurSikarwar/LeetCode/tree/master/0050-powx-n) |
+## Sorting
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
