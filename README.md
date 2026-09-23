@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/MadhurSikarwar/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0078-subsets) |
+| [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
 ## Backtracking
 |  |
 | ------- |
@@ -44,4 +46,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
+## Union-Find
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
+## Matrix
+|  |
+| ------- |
+| [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
 <!---LeetCode Topics End-->
