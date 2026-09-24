@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/MadhurSikarwar/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0078-subsets) |
 | [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
@@ -67,5 +68,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/MadhurSikarwar/LeetCode/tree/master/0053-maximum-subarray) |
 | [0198-house-robber](https://github.com/MadhurSikarwar/LeetCode/tree/master/0198-house-robber) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/MadhurSikarwar/LeetCode/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
