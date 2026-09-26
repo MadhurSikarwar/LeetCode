@@ -5,7 +5,7 @@ public:
         int maxCount = 0;
         for (int i = 0; i < n; i++) {
             long long sum = 0;
-            set<int> st;
+            unordered_set<int> st;
             for (int j = i; j < n; j++) {
                 sum += nums[j];
                 int numMod = ((nums[j] % k) + k) % k;
