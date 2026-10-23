@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0322-coin-change](https://github.com/MadhurSikarwar/LeetCode/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/MadhurSikarwar/LeetCode/tree/master/0413-arithmetic-slices) |
+| [0416-partition-equal-subset-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/MadhurSikarwar/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0740-delete-and-earn](https://github.com/MadhurSikarwar/LeetCode/tree/master/0740-delete-and-earn) |
 | [0904-fruit-into-baskets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0904-fruit-into-baskets) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/MadhurSikarwar/LeetCode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/MadhurSikarwar/LeetCode/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/MadhurSikarwar/LeetCode/tree/master/0413-arithmetic-slices) |
+| [0416-partition-equal-subset-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0740-delete-and-earn](https://github.com/MadhurSikarwar/LeetCode/tree/master/0740-delete-and-earn) |
 | [0931-minimum-falling-path-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/MadhurSikarwar/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
@@ -215,8 +217,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/MadhurSikarwar/LeetCode/tree/master/0322-coin-change) |
+| [0416-partition-equal-subset-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/MadhurSikarwar/LeetCode/tree/master/0322-coin-change) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
