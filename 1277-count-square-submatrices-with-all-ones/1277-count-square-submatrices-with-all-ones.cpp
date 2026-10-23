@@ -13,7 +13,6 @@ public:
             dp[i][0] = matrix[i][0];
         }
         // starting to iterate from the first row and first col itself
-
         for (int i = 1; i < row; i++) {
             for (int j = 1; j < col; j++) {
                 if (matrix[i][j] == 0)
