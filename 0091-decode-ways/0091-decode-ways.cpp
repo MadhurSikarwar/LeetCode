@@ -1,24 +1,17 @@
 class Solution {
 public:
-    int solve(int index, string s, vector<int>& dp) {
-        if(index == s.length())
-            return 1;
-        if (dp[index] != -1)
-            return dp[index];
-
-        if(s[index] == '0') return 0;
-        int ways = solve(index+1,s,dp);
-        if (index + 1 < s.size()) {
-            string str = s.substr(index,2);
-            int place = stoi(str);
-            if (place >= 10 && place <= 26)
-                ways += solve(index + 2, s, dp);
-        }
-        return dp[index]  = ways;
-    }
     int numDecodings(string s) {
-        int len = s.size();
-        vector<int> dp(len, -1);
-        return solve(0,s,dp);
+        int n = s.size();
+        vector<int> dp(n + 1, 0);
+        dp[0] = 1;
+        dp[1] = (s[0] == '0') ? 0 : 1;
+        for (int i = 2; i <= n; i++) {
+            if (s[i - 1] != '0')
+                dp[i] += dp[i - 1];
+            int num = stoi(s.substr(i - 2, 2));
+            if (num >= 10 && num <= 26)
+                dp[i] += dp[i - 2];
+        }
+        return dp[n];
     }
 };
