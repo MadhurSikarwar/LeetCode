@@ -29,7 +29,10 @@ public:
 
         if ((sum + target) % 2 != 0)
             return 0;
-
+        //Positive - Negative = Target 
+        //Positive + Negative = Sum 
+        //2Positive = target + sum 
+        //Positive = (target + sum)/2
         int targetSum = (sum + target) / 2;
         vector<vector<int>> dp(n, vector<int>(targetSum + 1, -1));
         return function(n - 1, (sum + target) / 2, nums, dp);
