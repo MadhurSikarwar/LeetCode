@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
 | [1020-number-of-enclaves](https://github.com/MadhurSikarwar/LeetCode/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/MadhurSikarwar/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/MadhurSikarwar/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/MadhurSikarwar/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1049-last-stone-weight-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/1049-last-stone-weight-ii) |
 | [1052-grumpy-bookstore-owner](https://github.com/MadhurSikarwar/LeetCode/tree/master/1052-grumpy-bookstore-owner) |
+| [1254-number-of-closed-islands](https://github.com/MadhurSikarwar/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/MadhurSikarwar/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/MadhurSikarwar/LeetCode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MadhurSikarwar/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -88,11 +90,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
 | [0322-coin-change](https://github.com/MadhurSikarwar/LeetCode/tree/master/0322-coin-change) |
 | [1020-number-of-enclaves](https://github.com/MadhurSikarwar/LeetCode/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/MadhurSikarwar/LeetCode/tree/master/1254-number-of-closed-islands) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
 | [1020-number-of-enclaves](https://github.com/MadhurSikarwar/LeetCode/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/MadhurSikarwar/LeetCode/tree/master/1254-number-of-closed-islands) |
 ## Matrix
 |  |
 | ------- |
@@ -100,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
 | [0931-minimum-falling-path-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/MadhurSikarwar/LeetCode/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/MadhurSikarwar/LeetCode/tree/master/1254-number-of-closed-islands) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/MadhurSikarwar/LeetCode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1463-cherry-pickup-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/1463-cherry-pickup-ii) |
 ## Dynamic Programming
