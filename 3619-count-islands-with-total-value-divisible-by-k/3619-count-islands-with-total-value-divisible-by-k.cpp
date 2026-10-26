@@ -13,8 +13,7 @@ public:
         int dc[] = {1,-1,0,0};
         q.push({r,c});
         while(!q.empty()){
-            int x = q.front().first;
-            int y = q.front().second;
+            auto[x,y] = q.front();
             q.pop();
             sumComponent += grid[x][y];
             for(int i=0;i<4;i++){
