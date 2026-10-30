@@ -1,5 +1,7 @@
 class Solution {
 public:
+    //whenever we are asked for the exact k amount,
+    //calculate for atmost K and atmose K-1 and subtract them to get the exact amount for K 
     int atMostK(vector<int>& nums, int k) {
         unordered_map<int, int> mp;
         int left = 0;
