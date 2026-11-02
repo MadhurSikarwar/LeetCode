@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/MadhurSikarwar/LeetCode/tree/master/0322-coin-change) |
 | [0413-arithmetic-slices](https://github.com/MadhurSikarwar/LeetCode/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0494-target-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0518-coin-change-ii) |
 | [0713-subarray-product-less-than-k](https://github.com/MadhurSikarwar/LeetCode/tree/master/0713-subarray-product-less-than-k) |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/MadhurSikarwar/LeetCode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/MadhurSikarwar/LeetCode/tree/master/0062-unique-paths) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [2409-count-days-spent-together](https://github.com/MadhurSikarwar/LeetCode/tree/master/2409-count-days-spent-together) |
 ## Recursion
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/MadhurSikarwar/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Quicksort
