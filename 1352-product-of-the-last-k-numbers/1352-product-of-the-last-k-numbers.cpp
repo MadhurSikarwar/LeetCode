@@ -19,7 +19,7 @@ public:
         // agar k n se bada hai to 0 return kardo direct
         if (k >= n)
             return 0;
-        return (stream[n - 1] / stream[n - k - 1]);
+        return (stream[n-1] / stream[n-k-1]);
     }
 };
 
