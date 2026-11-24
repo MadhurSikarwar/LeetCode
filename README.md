@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0146-lru-cache) |
 | [0424-longest-repeating-character-replacement](https://github.com/MadhurSikarwar/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0460-lfu-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0460-lfu-cache) |
 | [0567-permutation-in-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0567-permutation-in-string) |
 | [0740-delete-and-earn](https://github.com/MadhurSikarwar/LeetCode/tree/master/0740-delete-and-earn) |
 | [0904-fruit-into-baskets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0904-fruit-into-baskets) |
@@ -352,15 +353,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0460-lfu-cache) |
 ## Design
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0460-lfu-cache) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MadhurSikarwar/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 ## Doubly-Linked List
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0460-lfu-cache) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
