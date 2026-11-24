@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/MadhurSikarwar/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1463-cherry-pickup-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MadhurSikarwar/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1691-maximum-height-by-stacking-cuboids](https://github.com/MadhurSikarwar/LeetCode/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1695-maximum-erasure-value](https://github.com/MadhurSikarwar/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [1901-find-a-peak-element-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/1901-find-a-peak-element-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1691-maximum-height-by-stacking-cuboids](https://github.com/MadhurSikarwar/LeetCode/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/MadhurSikarwar/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Quicksort
@@ -179,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/MadhurSikarwar/LeetCode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1463-cherry-pickup-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/1463-cherry-pickup-ii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MadhurSikarwar/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1691-maximum-height-by-stacking-cuboids](https://github.com/MadhurSikarwar/LeetCode/tree/master/1691-maximum-height-by-stacking-cuboids) |
 ## Divide and Conquer
 |  |
 | ------- |
