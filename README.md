@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/MadhurSikarwar/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0368-largest-divisible-subset](https://github.com/MadhurSikarwar/LeetCode/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1154-day-of-the-year](https://github.com/MadhurSikarwar/LeetCode/tree/master/1154-day-of-the-year) |
 | [1248-count-number-of-nice-subarrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1352-product-of-the-last-k-numbers](https://github.com/MadhurSikarwar/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2409-count-days-spent-together](https://github.com/MadhurSikarwar/LeetCode/tree/master/2409-count-days-spent-together) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/MadhurSikarwar/LeetCode/tree/master/1092-shortest-common-supersequence) |
 | [1143-longest-common-subsequence](https://github.com/MadhurSikarwar/LeetCode/tree/master/1143-longest-common-subsequence) |
+| [1154-day-of-the-year](https://github.com/MadhurSikarwar/LeetCode/tree/master/1154-day-of-the-year) |
 | [1208-get-equal-substrings-within-budget](https://github.com/MadhurSikarwar/LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/MadhurSikarwar/LeetCode/tree/master/1312-minimum-insertion-steps-to-make-a-string-palindrome) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/MadhurSikarwar/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
