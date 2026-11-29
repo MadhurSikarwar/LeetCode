@@ -25,12 +25,10 @@ public:
                 if (j) {
                     int take = -prices[i] + next1[0];
                     int notTake = next1[1];
-
                     curr[j] = max(take, notTake);
                 } else {
                     int take = prices[i] + next2[1];
                     int notTake = next1[0];
-
                     curr[j] = max(take, notTake);
                 }
             }
