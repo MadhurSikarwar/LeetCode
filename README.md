@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/MadhurSikarwar/LeetCode/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/MadhurSikarwar/LeetCode/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0063-unique-paths-ii) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/MadhurSikarwar/LeetCode/tree/master/0022-generate-parentheses) |
+| [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/MadhurSikarwar/LeetCode/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/MadhurSikarwar/LeetCode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/MadhurSikarwar/LeetCode/tree/master/0062-unique-paths) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MadhurSikarwar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Greedy
 |  |
@@ -323,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0567-permutation-in-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0567-permutation-in-string) |
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -411,4 +415,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1175-prime-arrangements](https://github.com/MadhurSikarwar/LeetCode/tree/master/1175-prime-arrangements) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
