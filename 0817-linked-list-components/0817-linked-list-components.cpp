@@ -18,6 +18,7 @@ public:
         int count = 0;
         ListNode* temp = head;
         while (temp != nullptr) {
+            //condition to break kab karni hai and count kab increment karna hai 
             if (st.count(temp->val) &&
                 (temp->next == nullptr || !st.count(temp->next->val))) {
                 count++;
