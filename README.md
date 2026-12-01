@@ -264,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/MadhurSikarwar/LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0804-unique-morse-code-words](https://github.com/MadhurSikarwar/LeetCode/tree/master/0804-unique-morse-code-words) |
+| [0844-backspace-string-compare](https://github.com/MadhurSikarwar/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MadhurSikarwar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/MadhurSikarwar/LeetCode/tree/master/1092-shortest-common-supersequence) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0844-backspace-string-compare](https://github.com/MadhurSikarwar/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MadhurSikarwar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Greedy
 |  |
@@ -363,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0567-permutation-in-string) |
 | [0832-flipping-an-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/MadhurSikarwar/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Knapsack Problem
@@ -428,6 +431,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0832-flipping-an-image) |
+| [0844-backspace-string-compare](https://github.com/MadhurSikarwar/LeetCode/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/MadhurSikarwar/LeetCode/tree/master/3360-stone-removal-game) |
 ## Data Stream
