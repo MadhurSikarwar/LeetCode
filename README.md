@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/MadhurSikarwar/LeetCode/tree/master/0713-subarray-product-less-than-k) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/MadhurSikarwar/LeetCode/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0740-delete-and-earn](https://github.com/MadhurSikarwar/LeetCode/tree/master/0740-delete-and-earn) |
+| [0812-largest-triangle-area](https://github.com/MadhurSikarwar/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0904-fruit-into-baskets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0931-minimum-falling-path-sum) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0368-largest-divisible-subset](https://github.com/MadhurSikarwar/LeetCode/tree/master/0368-largest-divisible-subset) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/MadhurSikarwar/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0812-largest-triangle-area](https://github.com/MadhurSikarwar/LeetCode/tree/master/0812-largest-triangle-area) |
 | [1154-day-of-the-year](https://github.com/MadhurSikarwar/LeetCode/tree/master/1154-day-of-the-year) |
 | [1175-prime-arrangements](https://github.com/MadhurSikarwar/LeetCode/tree/master/1175-prime-arrangements) |
 | [1248-count-number-of-nice-subarrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -438,4 +440,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
+## Geometry
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/MadhurSikarwar/LeetCode/tree/master/0812-largest-triangle-area) |
+## Polygons
+|  |
+| ------- |
+| [0812-largest-triangle-area](https://github.com/MadhurSikarwar/LeetCode/tree/master/0812-largest-triangle-area) |
 <!---LeetCode Topics End-->
