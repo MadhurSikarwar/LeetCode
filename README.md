@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0078-subsets) |
+| [0342-power-of-four](https://github.com/MadhurSikarwar/LeetCode/tree/master/0342-power-of-four) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/MadhurSikarwar/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Math
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/MadhurSikarwar/LeetCode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/MadhurSikarwar/LeetCode/tree/master/0062-unique-paths) |
 | [0168-excel-sheet-column-title](https://github.com/MadhurSikarwar/LeetCode/tree/master/0168-excel-sheet-column-title) |
+| [0342-power-of-four](https://github.com/MadhurSikarwar/LeetCode/tree/master/0342-power-of-four) |
 | [0368-largest-divisible-subset](https://github.com/MadhurSikarwar/LeetCode/tree/master/0368-largest-divisible-subset) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/MadhurSikarwar/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0044-wildcard-matching](https://github.com/MadhurSikarwar/LeetCode/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/MadhurSikarwar/LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/MadhurSikarwar/LeetCode/tree/master/0203-remove-linked-list-elements) |
+| [0342-power-of-four](https://github.com/MadhurSikarwar/LeetCode/tree/master/0342-power-of-four) |
 ## Sorting
 |  |
 | ------- |
