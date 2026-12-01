@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0025-reverse-nodes-in-k-group](https://github.com/MadhurSikarwar/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0044-wildcard-matching](https://github.com/MadhurSikarwar/LeetCode/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/MadhurSikarwar/LeetCode/tree/master/0050-powx-n) |
+| [0203-remove-linked-list-elements](https://github.com/MadhurSikarwar/LeetCode/tree/master/0203-remove-linked-list-elements) |
 ## Sorting
 |  |
 | ------- |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0025-reverse-nodes-in-k-group](https://github.com/MadhurSikarwar/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0146-lru-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0146-lru-cache) |
+| [0203-remove-linked-list-elements](https://github.com/MadhurSikarwar/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0460-lfu-cache](https://github.com/MadhurSikarwar/LeetCode/tree/master/0460-lfu-cache) |
 ## Design
 |  |
