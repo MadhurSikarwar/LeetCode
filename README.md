@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0078-subsets) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/MadhurSikarwar/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Math
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/MadhurSikarwar/LeetCode/tree/master/0062-unique-paths) |
 | [0168-excel-sheet-column-title](https://github.com/MadhurSikarwar/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0368-largest-divisible-subset](https://github.com/MadhurSikarwar/LeetCode/tree/master/0368-largest-divisible-subset) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/MadhurSikarwar/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1154-day-of-the-year](https://github.com/MadhurSikarwar/LeetCode/tree/master/1154-day-of-the-year) |
 | [1175-prime-arrangements](https://github.com/MadhurSikarwar/LeetCode/tree/master/1175-prime-arrangements) |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/MadhurSikarwar/LeetCode/tree/master/0091-decode-ways) |
 | [0115-distinct-subsequences](https://github.com/MadhurSikarwar/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0168-excel-sheet-column-title](https://github.com/MadhurSikarwar/LeetCode/tree/master/0168-excel-sheet-column-title) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/MadhurSikarwar/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0424-longest-repeating-character-replacement](https://github.com/MadhurSikarwar/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/MadhurSikarwar/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
