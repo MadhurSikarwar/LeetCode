@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0804-unique-morse-code-words](https://github.com/MadhurSikarwar/LeetCode/tree/master/0804-unique-morse-code-words) |
 | [0812-largest-triangle-area](https://github.com/MadhurSikarwar/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0817-linked-list-components](https://github.com/MadhurSikarwar/LeetCode/tree/master/0817-linked-list-components) |
+| [0832-flipping-an-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0832-flipping-an-image) |
 | [0904-fruit-into-baskets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0930-binary-subarrays-with-sum) |
 | [0931-minimum-falling-path-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0931-minimum-falling-path-sum) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/MadhurSikarwar/LeetCode/tree/master/0078-subsets) |
 | [0342-power-of-four](https://github.com/MadhurSikarwar/LeetCode/tree/master/0342-power-of-four) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/MadhurSikarwar/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0832-flipping-an-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0832-flipping-an-image) |
 ## Math
 |  |
 | ------- |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0130-surrounded-regions](https://github.com/MadhurSikarwar/LeetCode/tree/master/0130-surrounded-regions) |
+| [0832-flipping-an-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0832-flipping-an-image) |
 | [0931-minimum-falling-path-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0931-minimum-falling-path-sum) |
 | [1020-number-of-enclaves](https://github.com/MadhurSikarwar/LeetCode/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/MadhurSikarwar/LeetCode/tree/master/1254-number-of-closed-islands) |
@@ -359,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0344-reverse-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0567-permutation-in-string) |
+| [0832-flipping-an-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0832-flipping-an-image) |
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Knapsack Problem
@@ -423,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0832-flipping-an-image) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/MadhurSikarwar/LeetCode/tree/master/3360-stone-removal-game) |
 ## Data Stream
