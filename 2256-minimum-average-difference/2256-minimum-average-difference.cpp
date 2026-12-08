@@ -13,6 +13,8 @@ public:
             suffix[i] = suffix[i + 1] + nums[i];
         }
         vector<long long> avgDiff(len, 0);
+        int minAns = INT_MAX;
+        int minIndex = 0;
         for (int i = 0; i < len; i++) {
             int avgLeft = prefix[i] / (i + 1);
             int avgRight = 0;
@@ -20,10 +22,6 @@ public:
                 avgRight = suffix[i+1] / (len - i - 1);
             }
             avgDiff[i] = abs(avgLeft - avgRight);
-        }
-        int minAns = INT_MAX;
-        int minIndex = 0;
-        for (int i = 0; i < len; i++) {
             if (avgDiff[i] < minAns) {
                 minAns = avgDiff[i];
                 minIndex = i;
