@@ -296,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2484-count-palindromic-subsequences](https://github.com/MadhurSikarwar/LeetCode/tree/master/2484-count-palindromic-subsequences) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/MadhurSikarwar/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MadhurSikarwar/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/MadhurSikarwar/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Combinatorics
 |  |
 | ------- |
@@ -388,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MadhurSikarwar/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/MadhurSikarwar/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Knapsack Problem
 |  |
 | ------- |
