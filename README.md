@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/MadhurSikarwar/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MadhurSikarwar/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MadhurSikarwar/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/MadhurSikarwar/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3909-compare-sums-of-bitonic-parts](https://github.com/MadhurSikarwar/LeetCode/tree/master/3909-compare-sums-of-bitonic-parts) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/MadhurSikarwar/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Backtracking
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MadhurSikarwar/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/MadhurSikarwar/LeetCode/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [2484-count-palindromic-subsequences](https://github.com/MadhurSikarwar/LeetCode/tree/master/2484-count-palindromic-subsequences) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/MadhurSikarwar/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/MadhurSikarwar/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Divide and Conquer
 |  |
