@@ -20,7 +20,6 @@ public:
         int low = *max_element(nums.begin(),nums.end());
         int high = accumulate(nums.begin(),nums.end(),0);
         int finalAns = high;
-        int len = nums.size();
         while(low <= high){
             int mid = low + (high-low)/2;
             if(binarySearch(nums,k,mid)){
