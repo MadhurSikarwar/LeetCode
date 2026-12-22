@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/MadhurSikarwar/LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/MadhurSikarwar/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0342-power-of-four](https://github.com/MadhurSikarwar/LeetCode/tree/master/0342-power-of-four) |
+| [1106-parsing-a-boolean-expression](https://github.com/MadhurSikarwar/LeetCode/tree/master/1106-parsing-a-boolean-expression) |
 | [2094-finding-3-digit-even-numbers](https://github.com/MadhurSikarwar/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 ## Sorting
 |  |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MadhurSikarwar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1048-longest-string-chain](https://github.com/MadhurSikarwar/LeetCode/tree/master/1048-longest-string-chain) |
 | [1092-shortest-common-supersequence](https://github.com/MadhurSikarwar/LeetCode/tree/master/1092-shortest-common-supersequence) |
+| [1106-parsing-a-boolean-expression](https://github.com/MadhurSikarwar/LeetCode/tree/master/1106-parsing-a-boolean-expression) |
 | [1143-longest-common-subsequence](https://github.com/MadhurSikarwar/LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1154-day-of-the-year](https://github.com/MadhurSikarwar/LeetCode/tree/master/1154-day-of-the-year) |
 | [1208-get-equal-substrings-within-budget](https://github.com/MadhurSikarwar/LeetCode/tree/master/1208-get-equal-substrings-within-budget) |
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0844-backspace-string-compare](https://github.com/MadhurSikarwar/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/MadhurSikarwar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1106-parsing-a-boolean-expression](https://github.com/MadhurSikarwar/LeetCode/tree/master/1106-parsing-a-boolean-expression) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/MadhurSikarwar/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
