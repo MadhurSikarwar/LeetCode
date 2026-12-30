@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1691-maximum-height-by-stacking-cuboids](https://github.com/MadhurSikarwar/LeetCode/tree/master/1691-maximum-height-by-stacking-cuboids) |
 | [1695-maximum-erasure-value](https://github.com/MadhurSikarwar/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [1901-find-a-peak-element-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/1901-find-a-peak-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/MadhurSikarwar/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2121-intervals-between-identical-elements](https://github.com/MadhurSikarwar/LeetCode/tree/master/2121-intervals-between-identical-elements) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/MadhurSikarwar/LeetCode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1695-maximum-erasure-value](https://github.com/MadhurSikarwar/LeetCode/tree/master/1695-maximum-erasure-value) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/MadhurSikarwar/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/MadhurSikarwar/LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
 | [2121-intervals-between-identical-elements](https://github.com/MadhurSikarwar/LeetCode/tree/master/2121-intervals-between-identical-elements) |
 | [2295-replace-elements-in-an-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2295-replace-elements-in-an-array) |
@@ -329,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/MadhurSikarwar/LeetCode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/MadhurSikarwar/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/MadhurSikarwar/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/MadhurSikarwar/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/MadhurSikarwar/LeetCode/tree/master/2301-match-substring-after-replacement) |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0992-subarrays-with-k-different-integers](https://github.com/MadhurSikarwar/LeetCode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/MadhurSikarwar/LeetCode/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/MadhurSikarwar/LeetCode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MadhurSikarwar/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/MadhurSikarwar/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
