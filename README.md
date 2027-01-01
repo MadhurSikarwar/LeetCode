@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MadhurSikarwar/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/MadhurSikarwar/LeetCode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/MadhurSikarwar/LeetCode/tree/master/0053-maximum-subarray) |
@@ -362,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/MadhurSikarwar/LeetCode/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/MadhurSikarwar/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0410-split-array-largest-sum](https://github.com/MadhurSikarwar/LeetCode/tree/master/0410-split-array-largest-sum) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/MadhurSikarwar/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0344-reverse-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0344-reverse-string) |
 | [0567-permutation-in-string](https://github.com/MadhurSikarwar/LeetCode/tree/master/0567-permutation-in-string) |
